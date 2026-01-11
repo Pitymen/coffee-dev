@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Dev | Saboreie o verdadeiro sabor do café</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-coffee"></i></div>
+                <div class="logo-text">Coffee Dev</div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Ínicio</a></li>
+                    <li><a href="#menu">Cardápio</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+ <section class="hero" id="home">
+    <div class="hero-slider">
+        <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1470&q=80');"></div>
+        <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1470&q=80');"></div>
+        <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1470&q=80');"></div>
+    </div>
+
+    <div class="hero-content container">
+        <h1>O Verdadeiro Sabor do Café</h1>
+        <p>No Coffee Dev, cada xícara é uma experiência única.</p>
+        <a href="#menu" class="btn btn-hero">Explorar Cardápio</a>
+    </div>
+</section>
+
+
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>EM ALTA</h2>
+            </div>
+            <div class="product-carousel" id="productCarousel">
+                <div class="product-image">
+                    <img id="pc-image" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Produto">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">
+                        <h3 id="pc-title">Expresso curto</h3>
+                        <span class="price" id="pc-price">R$ 8,90</span>
+                    </div>
+                    <p id="pc-desc">Nosso clássico expresso, preparado com grãos selecionados da Colômbia e torra média para um sabor equilibrado.</p>
+                </div>
+                <button class="arrow-btn" id="nextProduct" aria-label="Próximo produto"><i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img id="pc-image" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Produto">
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Expresso longo</h3>
+                            <span class="price">R$ 8,90</span>
+                        </div>
+                        <p>Nosso clássico expresso, preparado com grãos selecionados da Colômbia e torra média para um sabor equilibrado.</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img id="pc-image" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Produto">
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Cappuccino quente</h3>
+                            <span class="price">R$ 12,90</span>
+                        </div>
+                        <p>Uma combinação perfeita de expresso, leite vaporizado e uma generosa camada de espuma, finalizado com canela.</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img id="pc-image" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Produto">
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Capuccino Gelado</h3>
+                            <span class="price">R$ 14,90</span>
+                        </div>
+                        <p>Nosso expresso resfriado servido com gelo, leite e um toque de xarope de baunilha. Refrescante e encorpado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre Nós</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Interior da Cafeteria">
+                </div>
+                <div class="about-text">
+                    <h3>Nossa História</h3>
+                    <p>Fundada em 2025, o Coffee Dev nasceu da paixão pelo café de qualidade. Nossa missão é oferecer uma experiência única, onde cada cliente possa desfrutar de bebidas preparadas com cuidado e ingredientes selecionados.</p>
+                    <p>Nossos grãos são provenientes de pequenos produtores sustentáveis, com torra artesanal que realça o sabor e aroma únicos de cada variedade. Acreditamos que um bom café vai além da bebida - é sobre conexão, momentos especiais e prazer simples.</p>
+                    <p>Venha nos visitar e experimente o verdadeiro sabor do café artesanal em um ambiente acolhedor e inspirador.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Entre em Contato</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Endereço</h4>
+                            <p>-----------</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sábado: 8h às 17h</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Telefone</h4>
+                            <p>(11) 1234-5678</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Cafeteria Artesanal</h3>
+                    <p>O verdadeiro sabor do café em um ambiente acolhedor. Experimente nossa seleção de grãos especiais e bebidas artesanais.</p>
+                    <div class="social-icons">
+                        <a href="#https://www.instagram.com/oficialsaboreprosa/"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Sobre Nós</a></li>
+                        <li><a href="#menu">Cardápio</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Nosso Cardápio</h3>
+                    <ul class="footer-links">
+                        <li><a href="#menu">Cafés Especiais</a></li>
+                        <li><a href="#menu">Bebidas Geladas</a></li>
+                        <li><a href="#menu">Bolos e Sobremesas</a></li>
+                        <li><a href="#menu">Salgados Artesanais</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Cafeteria Artesanal. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
